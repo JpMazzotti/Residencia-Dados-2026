@@ -1,5 +1,5 @@
 
-nome = "Jp"
+nome = "Jota"
 email = "joao@gmail.com"
 idade =  int(input("Digite a sua Idade: "))
 
