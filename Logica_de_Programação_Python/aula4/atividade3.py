@@ -6,6 +6,6 @@ else:
     print("letra nao existe")
     
 if "maça" in frutas:
-     print("Fruta está na lista")
+    print("Fruta está na lista")
 else:
-     print("Fruta nao está na lista")       
+    print("Fruta nao está na lista")
