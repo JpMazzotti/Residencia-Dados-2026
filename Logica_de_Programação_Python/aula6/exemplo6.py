@@ -5,4 +5,6 @@ for i in range(len(frutas)):
     
     
 for indice, fruta in enumerate(frutas):
-    print(indice,fruta)    
+    print(indice,fruta)
+    
+    
